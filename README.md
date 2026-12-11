@@ -39,7 +39,7 @@ shafayatur@dev:~$ whoami --status
 - 🔭 Currently building: RAG-powered document intelligence systems
 - 🌱 Learning: advanced agentic workflow orchestration
 - 🧠 Interested in: LLM Systems, Agentic AI, Computer Vision, Applied ML for enterprise
-- 🎓 BSc Computer Science, BRAC University (2022 – 2026)
+- 🎓 BSc Computer Science and Engineering, BRAC University (2022 – 2026)
 - 📫 Reach me: shafayaturrahman21@gmail.com
 
 <br>
